@@ -1,0 +1,5 @@
+/target
+Cargo.lock
+passphrase.txt
+password_argon2.txt
+password_md5.txt

@@ -1,0 +1,15 @@
+[package]
+name = "passphrase-crypto"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+argon2 = "0.4"
+rand = "0.8"
+base64 = "0.21"
+md5 = "0.7"
+sha2 = "0.10"
+aes-gcm = "0.10"
+generic-array = "0.14"
+openssl = { version = "0.10", features = ["vendored"] }
